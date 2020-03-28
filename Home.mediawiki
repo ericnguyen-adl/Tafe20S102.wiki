@@ -1,0 +1,4 @@
+'''Home page: Welcome to the Start_Finance Application'''
+*  '''Start_Finance''' is an existing open source project which will be developed further with new features by Tafe students. 
+*  The project was created by ''Eric Nguyen''. Subsequently, ''Jake Lilley'' was invited as a collaborator so that multiple users are developing codes at the same time.
+
