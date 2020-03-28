@@ -1,0 +1,1 @@
+Use the initial Start Finance application project code for further development. The project needs to develop the code to include the features of maintaining account information. Use the branching feature in Git so that the development can be branched (in parallel) for '''feat_PersonalInfo''' and '''feat_ContactDetails''' be carried by two developers.
