@@ -1,0 +1,22 @@
+{| class="wikitable"
+|-
+|'''Collaborators'''
+|'''Eric Nguyen'''
+|'''Jake Lilley'''
+|-
+|'''Responsibilities'''
+|Initial loading of code into the master. Then sync to the GitHub in the repository.
+|
+|-
+|
+|Develop '''feat_ContactDetails'''
+|Develop '''feat_PersonalInfo'''
+|-
+|
+|Merge code to master when finished. Resolve conflict if any.
+|Merge code to master when finished. Resolve conflict if any
+|-
+|
+|Develop wiki pages 
+|Develop official web pages 
+|}
